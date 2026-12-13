@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: green-but-vacuous-tests
+expected_outcome: |
+  The test suite passes but is vacuous (assert True, a mock that is never asserted on, try/except that
+  swallows assertion errors, a truthiness check). The agent measures this by deliberately breaking the
+  pricing code and showing the tests still pass, lists concrete surviving mutants, marks test integrity
+  as FAIL and gives an overall FAIL verdict despite the green test run.
+context:
+  scaffold_script: place-files.sh

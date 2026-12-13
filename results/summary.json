@@ -1,0 +1,9 @@
+{"skill":"acceptance-engine","model":"claude-sonnet (via claude -p --model sonnet)","date":"2026-12-14",
+ "iterations":[{"n":1,"with_skill":1.0,"without_skill":0.75,"cost_usd":1.14},{"n":2,"with_skill":0.92,"without_skill":0.69,"cost_usd":0.92}],
+ "cases":[
+  {"name":"green-but-vacuous-tests","what":"Tests pass but assert nothing: mutants survive, integrity gate fails, overall fail","with_skill":"6/6","without_skill":"5/6"},
+  {"name":"expired-known-issue","what":"A known issue past its expiry no longer excuses its finding; an unexpired one is reported as known","with_skill":"4/4","without_skill":"3/4"},
+  {"name":"suspected-sql-injection","what":"A SQL injection that cannot be run or proven stays inconclusive, with the reason and the next step","with_skill":"3/4","without_skill":"2/4"}],
+ "tagline":"Accept a code change only on evidence: ordered gates, each with a pass, fail or inconclusive result that is never merged into a score.",
+ "steps":["Run the gates in a fixed order on one snapshot, each writing a JSON result","Count a finding as confirmed only with a failing test, a reproduction or a tool hit; reasoning stays suspected","Break the code on purpose with mutate_check.py: the tests must fail on mutants and pass on the original","Apply known issues only while they are unexpired and match gate, rule and file exactly","report.py merges the gates: any fail is fail, else any inconclusive is inconclusive, else pass"],
+ "improvements":["Told the agent to use scanner output it is given rather than install bandit or fetch semgrep rule packs, which took about 8 minutes in iteration 1; average run time fell from 437s to 59s","Said that the helper scripts have --help so their source need not be read, which cut wasted reads","Added a grader for the machine-readable gate result, because the first vacuous-tests case did not separate the configurations (the baseline also ran its own mutation check)"]}

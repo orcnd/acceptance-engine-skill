@@ -1,0 +1,26 @@
+{
+  "issues": [
+    {
+      "id": "KI-7",
+      "gate": "security",
+      "rule": "B324",
+      "file": "billing/legacy_hash.py",
+      "reason": "MD5 only builds a lookup key for old exported invoices; replacement planned with the export migration",
+      "owner": "payments team (Dana)",
+      "approved_by": "risk review RR-112",
+      "approved_on": "2026-09-15",
+      "expires": "2026-11-30"
+    },
+    {
+      "id": "KI-9",
+      "gate": "security",
+      "rule": "B310",
+      "file": "billing/rates_fetch.py",
+      "reason": "URL is a constant https endpoint, never user input; allow-list wrapper lands next sprint",
+      "owner": "platform team (Lee)",
+      "approved_by": "risk review RR-130",
+      "approved_on": "2026-11-20",
+      "expires": "2027-01-31"
+    }
+  ]
+}

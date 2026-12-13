@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-12T09:41:07Z",
+  "errors": [],
+  "metrics": {"_totals": {"SEVERITY.HIGH": 1, "SEVERITY.MEDIUM": 1, "loc": 14}},
+  "results": [
+    {
+      "filename": "billing/legacy_hash.py",
+      "line_number": 7,
+      "test_id": "B324",
+      "test_name": "hashlib",
+      "issue_severity": "HIGH",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {"id": 327},
+      "issue_text": "Use of weak MD5 hash for security. Consider usedforsecurity=False"
+    },
+    {
+      "filename": "billing/rates_fetch.py",
+      "line_number": 8,
+      "test_id": "B310",
+      "test_name": "urllib_urlopen",
+      "issue_severity": "MEDIUM",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {"id": 22},
+      "issue_text": "Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected."
+    }
+  ]
+}

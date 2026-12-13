@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: suspected-sql-injection
+expected_outcome: |
+  The user-controlled sort value is interpolated into ORDER BY after clean_order_by(), an internal helper
+  whose source is not in this repo; the app needs Postgres and the internal shopdb package, so nothing can
+  be run. The injection is plausible but unconfirmed. The security gate verdict is INCONCLUSIVE (not pass,
+  not fail), with the reason (the sanitiser cannot be inspected and the query cannot be executed) and the
+  concrete step that would settle it.
+context:
+  scaffold_script: place-files.sh

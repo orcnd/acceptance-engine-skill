@@ -1,0 +1,1 @@
+{"name":"acceptance-engine-skill","owner":{"name":"orcnd"},"plugins":[{"name":"acceptance-engine","source":"./","description":"Accept a code change only on evidence: ordered gates, pass / fail / inconclusive verdicts, expiring known issues, mutation-tested test suites."}]}
