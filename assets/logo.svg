@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="acceptance-engine logo">
+  <rect width="128" height="128" rx="28" fill="#1e2120"/>
+  <path d="M30 92 V44 H98 V92" fill="none" stroke="#9aa199" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="64" cy="24" r="12" fill="#5fd08f"/>
+  <rect x="48" y="62" width="32" height="26" rx="4" fill="#eeeae0"/>
+  <rect x="18" y="92" width="92" height="14" rx="7" fill="#4a514c"/>
+  <circle cx="34" cy="99" r="3.5" fill="#1e2120"/>
+  <circle cx="64" cy="99" r="3.5" fill="#1e2120"/>
+  <circle cx="94" cy="99" r="3.5" fill="#1e2120"/>
+</svg>

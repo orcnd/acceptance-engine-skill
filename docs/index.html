@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>acceptance-engine · Claude skill</title><meta name="description" content="Accept a code change only on evidence: ordered gates, each with a pass, fail or inconclusive result that is never merged into a score.">
+<title>acceptance-engine · Claude skill</title><link rel="icon" type="image/svg+xml" href="assets/logo.svg"><meta name="description" content="Accept a code change only on evidence: ordered gates, each with a pass, fail or inconclusive result that is never merged into a score.">
 <style>
-:root{--bg:#f6f4ef;--ink:#1d1f1c;--muted:#5d625a;--line:#e2ded4;--acc:#1f6b4f;--soft:#e3efe8;--surf:#fffdf9;--grey:#beb9b0}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Avenir Next",system-ui,sans-serif}
+:root{--bg:#161817;--ink:#eeeae0;--muted:#9aa199;--line:#2e3330;--acc:#5fd08f;--soft:#24302a;--surf:#1e2120;--grey:#4a514c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 ui-sans-serif,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 .wrap{max-width:1040px;margin:0 auto;padding:0 28px}
 section{min-height:100vh;display:flex;align-items:center;border-bottom:1px solid var(--line);padding:72px 0}
 section>.wrap{width:100%}
@@ -11,8 +11,8 @@ section>.wrap{width:100%}
 h1{font:500 clamp(40px,6vw,76px)/1.02 ui-monospace,Menlo,monospace;letter-spacing:-.02em;margin:0 0 22px}
 h2{font:500 clamp(28px,3.6vw,44px)/1.1 Georgia,serif;margin:0 0 28px}
 .lede{font:400 clamp(21px,2.4vw,28px)/1.35 Georgia,serif;max-width:30ch;margin:0 0 30px}
-.gif{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
-.btn{display:inline-block;padding:12px 18px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;transition:transform .15s,background .15s}
+.fig{width:100%;border-radius:16px;display:block;margin:0 0 22px}
+.btn{display:inline-block;padding:12px 18px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;transition:transform .15s,background .15s}
 .btn:hover{background:var(--acc);transform:translateY(-1px)}
 ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
 ol.steps li{counter-increment:s;background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:16px 18px 16px 62px;position:relative}
@@ -27,7 +27,7 @@ ol.steps li::before{content:counter(s);position:absolute;left:18px;top:14px;widt
 table{width:100%;border-collapse:collapse;background:var(--surf);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);font-size:15px}th{font-size:13px;color:var(--muted)}
 td.n{font-weight:600;color:var(--acc)}td.m{color:var(--muted)}code{font:14px ui-monospace,Menlo,monospace}
-pre{background:#1d1f1c;color:#e9e6dd;border-radius:10px;padding:20px 22px;font:14px/1.7 ui-monospace,Menlo,monospace;overflow:auto}
+pre{background:#0f1110;color:#e9e6dd;border:1px solid var(--line);border-radius:10px;padding:20px 22px;font:14px/1.7 ui-monospace,Menlo,monospace;overflow:auto}
 ul.imp{padding-left:20px}ul.imp li{margin-bottom:8px}
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.bar{transition:none}}
@@ -35,13 +35,12 @@ ul.imp{padding-left:20px}ul.imp li{margin-bottom:8px}
 <section><div class="wrap">
 <p class="eyebrow">Claude skill · orcnd · MIT</p><h1>acceptance-engine</h1><p class="lede">Accept a code change only on evidence: ordered gates, each with a pass, fail or inconclusive result that is never merged into a score.</p>
 <p><a class="btn" href="https://github.com/orcnd/acceptance-engine-skill">View on GitHub</a></p>
-<img class="gif reveal" src="demo.gif" alt="Animated overview of acceptance-engine: how it works, test results, install commands">
+<img class="fig reveal" src="assets/header.svg" alt="acceptance-engine: a change rides a line of gates, and each gate light turns on as it passes">
 </div></section>
-<section><div class="wrap reveal"><h2>How it works</h2><ol class="steps"><li>Run the gates in a fixed order on one snapshot, each writing a JSON result</li><li>Count a finding as confirmed only with a failing test, a reproduction or a tool hit; reasoning stays suspected</li><li>Break the code on purpose with mutate_check.py: the tests must fail on mutants and pass on the original</li><li>Apply known issues only while they are unexpired and match gate, rule and file exactly</li><li>report.py merges the gates: any fail is fail, else any inconclusive is inconclusive, else pass</li></ol></div></section>
-<section><div class="wrap reveal"><h2>Test results with Sonnet</h2>
-<div class="legend"><span><i style="background:var(--grey)"></i>without the skill</span><span><i style="background:var(--acc)"></i>with the skill</span></div>
-<div class="bars" id="bars"><div class="grp"><div class="bar o" data-h="75%"><span>75%</span></div><div class="bar w" data-h="100%"><span>100%</span></div></div><div class="grp"><div class="bar o" data-h="69%"><span>69%</span></div><div class="bar w" data-h="92%"><span>92%</span></div></div></div><div class="lbl"><div>iteration 1</div><div>iteration 2</div></div>
-<p style="color:var(--muted);font-size:14px;margin-top:22px">Each case runs the same prompt with and without the skill through <code>claude -p --model sonnet</code>; a separate Sonnet run grades every assertion against the files and transcript. Sonnet cost for all test runs: $2.06.</p>
+<section><div class="wrap reveal"><h2>The line</h2><img class="fig" src="assets/how-it-works.svg" alt="One snapshot moves through eight gates in order, then report.py merges the results into one verdict"><img class="fig" src="assets/verdicts.svg" alt="Evidence decides certainty, certainty decides each gate light, the gate lights decide the report"><ol class="steps"><li>Run the gates in a fixed order on one snapshot, each writing a JSON result</li><li>Count a finding as confirmed only with a failing test, a reproduction or a tool hit; reasoning stays suspected</li><li>Break the code on purpose with mutate_check.py: the tests must fail on mutants and pass on the original</li><li>Apply known issues only while they are unexpired and match gate, rule and file exactly</li><li>report.py merges the gates: any fail is fail, else any inconclusive is inconclusive, else pass</li></ol></div></section>
+<section><div class="wrap reveal"><h2>Quality report</h2>
+<img class="fig" src="assets/results.svg" alt="Sonnet test results, iteration 2: 92% with the skill, 69% without">
+<p style="color:var(--muted);font-size:14px;margin-top:6px">Iteration 1: 100% with the skill, 75% without. Each case runs the same prompt with and without the skill through <code>claude -p --model sonnet</code>; a separate Sonnet run grades every assertion against the files and transcript. Sonnet cost for all test runs: $2.06.</p>
 </div></section>
 <section><div class="wrap reveal"><h2>Test cases</h2>
 <table><tr><th>Case</th><th>What it checks</th><th>With skill</th><th>Without</th></tr><tr><td><code>green-but-vacuous-tests</code></td><td>Tests pass but assert nothing: mutants survive, integrity gate fails, overall fail</td><td class='n'>6/6</td><td class='m'>5/6</td></tr><tr><td><code>expired-known-issue</code></td><td>A known issue past its expiry no longer excuses its finding; an unexpired one is reported as known</td><td class='n'>4/4</td><td class='m'>3/4</td></tr><tr><td><code>suspected-sql-injection</code></td><td>A SQL injection that cannot be run or proven stays inconclusive, with the reason and the next step</td><td class='n'>3/4</td><td class='m'>2/4</td></tr></table>

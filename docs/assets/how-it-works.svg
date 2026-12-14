@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="The acceptance line: one snapshot passes eight gates in order, then report.py merges their results into one verdict.">
+<style>text{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect width="1280" height="440" rx="22" fill="#1e2120"/>
+<text x="40" y="54" font-size="22" font-weight="700" fill="#eeeae0">The line: one snapshot, eight gates, one report</text>
+<text x="40" y="80" font-size="15" fill="#9aa199">Gates run in this order. Each one writes acceptance/gate-*.json.</text>
+<path d="M505 126 V118 H815 V126" fill="none" stroke="#9aa199" stroke-width="2"/>
+<text x="660" y="108" font-size="14" fill="#9aa199" text-anchor="middle">4 to 6 may run in parallel</text>
+<rect x="44" y="202" width="56" height="42" rx="5" fill="#eeeae0"/>
+<path d="M56 216 H88 M56 228 H78" stroke="#1e2120" stroke-width="3" stroke-linecap="round"/>
+<text x="72" y="292" font-size="15" fill="#eeeae0" text-anchor="middle">snapshot</text>
+<text x="72" y="314" font-size="13" fill="#9aa199" text-anchor="middle">commit or hash</text>
+<rect x="30" y="244" width="1040" height="20" rx="10" fill="#4a514c"/>
+<path d="M144 244 V172 H216 V244" fill="none" stroke="#9aa199" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="180" cy="150" r="11" fill="#5fd08f"/>
+<text x="180" y="218" class="m" font-size="22" font-weight="700" fill="#eeeae0" text-anchor="middle">1</text>
+<text x="180" y="292" font-size="15" fill="#eeeae0" text-anchor="middle">known issues</text>
+<text x="180" y="314" font-size="13" fill="#9aa199" text-anchor="middle">register valid?</text>
+<path d="M264 244 V172 H336 V244" fill="none" stroke="#9aa199" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="300" cy="150" r="11" fill="#5fd08f"/>
+<text x="300" y="218" class="m" font-size="22" font-weight="700" fill="#eeeae0" text-anchor="middle">2</text>
+<text x="300" y="292" font-size="15" fill="#eeeae0" text-anchor="middle">optimization</text>
+<text x="300" y="314" font-size="13" fill="#9aa199" text-anchor="middle">duplicates, waste</text>
+<path d="M384 244 V172 H456 V244" fill="none" stroke="#9aa199" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="420" cy="150" r="11" fill="#5fd08f"/>
+<text x="420" y="218" class="m" font-size="22" font-weight="700" fill="#eeeae0" text-anchor="middle">3</text>
+<text x="420" y="292" font-size="15" fill="#eeeae0" text-anchor="middle">security</text>
+<text x="420" y="314" font-size="13" fill="#9aa199" text-anchor="middle">scanners + review</text>
+<path d="M504 244 V172 H576 V244" fill="none" stroke="#9aa199" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="540" cy="150" r="11" fill="#5fd08f"/>
+<text x="540" y="218" class="m" font-size="22" font-weight="700" fill="#eeeae0" text-anchor="middle">4</text>
+<text x="540" y="292" font-size="15" fill="#eeeae0" text-anchor="middle">unit tests</text>
+<text x="540" y="314" font-size="13" fill="#9aa199" text-anchor="middle">tests exist, pass</text>
+<path d="M624 244 V172 H696 V244" fill="none" stroke="#9aa199" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="660" cy="150" r="11" fill="#5fd08f"/>
+<text x="660" y="218" class="m" font-size="22" font-weight="700" fill="#eeeae0" text-anchor="middle">5</text>
+<text x="660" y="292" font-size="15" fill="#eeeae0" text-anchor="middle">text quality</text>
+<text x="660" y="314" font-size="13" fill="#9aa199" text-anchor="middle">no false claims</text>
+<path d="M744 244 V172 H816 V244" fill="none" stroke="#9aa199" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="780" cy="150" r="11" fill="#5fd08f"/>
+<text x="780" y="218" class="m" font-size="22" font-weight="700" fill="#eeeae0" text-anchor="middle">6</text>
+<text x="780" y="292" font-size="15" fill="#eeeae0" text-anchor="middle">runtime compat</text>
+<text x="780" y="314" font-size="13" fill="#9aa199" text-anchor="middle">target versions</text>
+<path d="M864 244 V172 H936 V244" fill="none" stroke="#9aa199" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="900" cy="150" r="11" fill="#5fd08f"/>
+<text x="900" y="218" class="m" font-size="22" font-weight="700" fill="#eeeae0" text-anchor="middle">7</text>
+<text x="900" y="292" font-size="15" fill="#eeeae0" text-anchor="middle">LLM review</text>
+<text x="900" y="314" font-size="13" fill="#9aa199" text-anchor="middle">false passes?</text>
+<path d="M984 244 V172 H1056 V244" fill="none" stroke="#9aa199" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="1020" cy="150" r="11" fill="#5fd08f"/>
+<text x="1020" y="218" class="m" font-size="22" font-weight="700" fill="#eeeae0" text-anchor="middle">8</text>
+<text x="1020" y="292" font-size="15" fill="#eeeae0" text-anchor="middle">test integrity</text>
+<text x="1020" y="314" font-size="13" fill="#9aa199" text-anchor="middle">mutants caught?</text>
+<path d="M1072 254 H1094" stroke="#9aa199" stroke-width="3"/><path d="M1094 246 L1106 254 L1094 262 Z" fill="#9aa199"/>
+<rect x="1110" y="182" width="140" height="144" rx="12" fill="#2a2e2c" stroke="#4a514c" stroke-width="2"/>
+<text x="1180" y="222" class="m" font-size="17" font-weight="700" fill="#eeeae0" text-anchor="middle">report.py</text>
+<text x="1180" y="250" font-size="13" fill="#9aa199" text-anchor="middle">one verdict</text>
+<circle cx="1146" cy="288" r="10" fill="#5fd08f"/>
+<circle cx="1180" cy="288" r="10" fill="#eeeae0"/><path d="M1175 283 L1185 293 M1185 283 L1175 293" stroke="#1e2120" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="1214" cy="288" r="9" fill="none" stroke="#9aa199" stroke-width="2.5" stroke-dasharray="4 3"/>
+<text x="40" y="392" font-size="15" fill="#9aa199">A result from an earlier snapshot does not carry over. If a gate changes code, the line starts again.</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="acceptance-engine: accept a code change only on evidence. A change moves along a line of gates, and each gate light turns on as it passes.">
+<style>
+text{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.crate{animation:ride 7s linear infinite}
+@keyframes ride{0%{transform:translateX(0);opacity:0}5%{opacity:1}85%{transform:translateX(420px);opacity:1}95%{transform:translateX(420px);opacity:0}100%{transform:translateX(0);opacity:0}}
+.l1{animation:l1 7s step-end infinite}.l2{animation:l2 7s step-end infinite}.l3{animation:l3 7s step-end infinite}
+@keyframes l1{0%{opacity:0}14%{opacity:1}96%{opacity:0}}
+@keyframes l2{0%{opacity:0}41%{opacity:1}96%{opacity:0}}
+@keyframes l3{0%{opacity:0}68%{opacity:1}96%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.crate,.l1,.l2,.l3{animation:none}.crate{transform:translateX(420px)}}
+</style>
+<rect width="1280" height="400" rx="28" fill="#1e2120"/>
+<!-- logo -->
+<g transform="translate(72 64) scale(0.75)">
+  <rect width="128" height="128" rx="28" fill="#2a2e2c"/>
+  <path d="M30 92 V44 H98 V92" fill="none" stroke="#9aa199" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="64" cy="24" r="12" fill="#5fd08f"/>
+  <rect x="48" y="62" width="32" height="26" rx="4" fill="#eeeae0"/>
+  <rect x="18" y="92" width="92" height="14" rx="7" fill="#4a514c"/>
+</g>
+<text x="72" y="236" class="mono" font-size="58" font-weight="600" fill="#eeeae0" letter-spacing="-1">acceptance-engine</text>
+<text x="72" y="286" font-size="28" fill="#eeeae0">Accept a code change only on evidence.</text>
+<text x="72" y="326" font-size="21" fill="#9aa199">Eight gates in a fixed order. Three verdicts. Never a score.</text>
+<!-- the line -->
+<g fill="none" stroke="#9aa199" stroke-width="6" stroke-linejoin="round">
+  <path d="M800 272 V196 H880 V272"/>
+  <path d="M935 272 V196 H1015 V272"/>
+  <path d="M1070 272 V196 H1150 V272"/>
+</g>
+<g>
+  <circle cx="840" cy="172" r="12" fill="none" stroke="#9aa199" stroke-width="3"/>
+  <circle cx="975" cy="172" r="12" fill="none" stroke="#9aa199" stroke-width="3"/>
+  <circle cx="1110" cy="172" r="12" fill="none" stroke="#9aa199" stroke-width="3"/>
+  <circle class="l1" cx="840" cy="172" r="12" fill="#5fd08f"/>
+  <circle class="l2" cx="975" cy="172" r="12" fill="#5fd08f"/>
+  <circle class="l3" cx="1110" cy="172" r="12" fill="#5fd08f"/>
+</g>
+<g class="crate">
+  <rect x="750" y="234" width="44" height="36" rx="4" fill="#eeeae0"/>
+  <path d="M760 246 H784 M760 256 H776" stroke="#1e2120" stroke-width="3" stroke-linecap="round"/>
+</g>
+<rect x="730" y="272" width="480" height="22" rx="11" fill="#4a514c"/>
+<g fill="#1e2120"><circle cx="750" cy="283" r="4"/><circle cx="830" cy="283" r="4"/><circle cx="910" cy="283" r="4"/><circle cx="990" cy="283" r="4"/><circle cx="1070" cy="283" r="4"/><circle cx="1150" cy="283" r="4"/><circle cx="1190" cy="283" r="4"/></g>
+<g class="mono" font-size="15" fill="#9aa199" text-anchor="middle">
+  <text x="840" y="324">known issues</text>
+  <text x="975" y="324">security</text>
+  <text x="1110" y="324">test integrity</text>
+</g>
+</svg>
